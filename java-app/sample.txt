@@ -1,0 +1,5 @@
+This is a sample text file for testing the word frequency counter.
+This file contains multiple lines and repeated words.
+The word "this" appears multiple times in this sample.
+Testing testing testing is fun when you see repeated words.
+Multithreading makes processing large files much faster and efficient.
